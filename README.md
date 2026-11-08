@@ -38,7 +38,7 @@
 ### 二、本分支独有的行为修复
 
 - **奥术转换桌的数量文字**改在物品图标之后单独分层绘制，不再被图标盖住。
-- **EMC 单位**按游戏语言显示（中文为 兆 / 京 / 垓 等中文数量级，不是 Quintillion 这类英文后缀），左上角 HUD 同步生效。
+- **EMC 单位**跟随 ProjectEF 的「EMC 单位」设置：设为中文就是 兆 / 京 / 垓，设为英文就是 Trillion / Quadrillion，左上角 HUD、奥术转换桌与各类提示文字同步生效；设为自动时按游戏语言显示（中文为 兆 / 京 / 垓 等中文数量级，不是 Quintillion 这类英文后缀）。该同步需要 ProjectEF 1.4 及以上，更早的前置只是按语言显示。
 - **EMC 每秒速率**之前显示成实际值的两倍，现已改为两次采样取平均。
 - **堆叠上限**改用 `getMaxStackSize()`，不再直接读 `MAX_STACK_SIZE`，兼容 Stackable 这类堆叠模组。
 - **删除失效的 Curios 数据**：上游 1.21.1 树里仍留着 `data/curios/` 文件，但模组实际用 Trinkets，这些死文件已清除，项链和戒指标签改为直接列物品 ID。
@@ -62,7 +62,7 @@
 - **[ProjectEF](https://github.com/SpacJoy/ProjectEF) 1.3.4**，即
   [ProjectEF 1.3.4 Release 页](https://github.com/SpacJoy/ProjectEF/releases/tag/1.3.4) 中适用于 Minecraft 26.3 的完整 JAR。
   这是硬性前置，缺少它 ProjectExpansionNeo 不会加载。
-- `ProjectExpansionNeo-26.3-1.2.0.jar`。
+- `ProjectExpansionNeo-26.3-1.2.1.jar`。
 
 选择普通的 ProjectEF JAR，例如 `ProjectEF-26.3-PE1.3.4.jar`，**不要**下载 `-api.jar` 或 `-sources.jar` 作为游戏模组安装。
 ProjectEF Neo 内嵌提供 Forge Config API Port 和权限库，无需单独安装。

@@ -194,6 +194,12 @@ public class EMCFormat extends DecimalFormat {
             if (getShort) {
                 return shortName;
             }
+            //ProjectEF's EMC unit setting wins when it is present: it is the switch the player uses, and
+            // without this every readout here kept the language's names while ProjectEF's own screens changed.
+            String forced = EmcUnitStyleSupport.longName(ordinal());
+            if (forced != null) {
+                return forced;
+            }
             //The long names used to be derived from the enum constant, which always read English no matter the game language.
             // They now come from the lang files, with the derived English name kept as the fallback.
             return Language.getInstance().getOrDefault("emc.projectexpansion.postfix." + ordinal(), getDefaultLongName());

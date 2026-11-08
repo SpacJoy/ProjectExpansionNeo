@@ -39,7 +39,7 @@ Recipe JSON now writes item references as plain strings instead of `{"item": "..
 ### 2. Behaviour fixes unique to this branch
 
 - **Arcane Transmutation Tablet count labels** are drawn in a separate stratum after the item icons, so the icons no longer cover them.
-- **EMC unit names** follow the game language (Chinese uses 兆 / 京 / 垓 and so on instead of Quintillion-style English suffixes). The top-left HUD uses the same formatter.
+- **EMC unit names** follow ProjectEF's EMC unit setting: Chinese prints 兆 / 京 / 垓, English prints Trillion / Quadrillion, and the top-left HUD, the arcane transmutation tablet and every tooltip agree. On auto the game language decides (Chinese uses 兆 / 京 / 垓 and so on instead of Quintillion-style English suffixes). The syncing needs ProjectEF 1.4 or newer; on an older prerequisite the names simply follow the language.
 - **EMC per second readout** was showing twice the real gain; the two 20-tick samples are now averaged instead of summed.
 - **Stack limits** go through `getMaxStackSize()` instead of reading `MAX_STACK_SIZE` directly, so stacking mods such as Stackable are respected.
 - **Curios data removed.** The upstream 1.21.1 tree still carried `data/curios/` files even though the mod targets Trinkets; those dead files are gone and the necklace/ring tags list item IDs directly.
@@ -63,7 +63,7 @@ Place the following in your instance's `mods/` directory:
 - **[ProjectEF](https://github.com/SpacJoy/ProjectEF) 1.3.4** — the full Minecraft 26.3 JAR, from the
   [ProjectEF 1.3.4 release page](https://github.com/SpacJoy/ProjectEF/releases/tag/1.3.4).
   This is a hard dependency; ProjectExpansionNeo does not load without it.
-- `ProjectExpansionNeo-26.3-1.2.0.jar`.
+- `ProjectExpansionNeo-26.3-1.2.1.jar`.
 
 Choose the regular ProjectEF JAR, such as `ProjectEF-26.3-PE1.3.4.jar`, **not** the `-api.jar` or `-sources.jar` asset.
 ProjectEF Neo bundles Forge Config API Port and the permissions library; you do not need to install them separately.
