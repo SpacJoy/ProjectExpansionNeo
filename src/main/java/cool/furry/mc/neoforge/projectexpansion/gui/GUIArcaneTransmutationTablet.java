@@ -62,27 +62,30 @@ public class GUIArcaneTransmutationTablet extends PEContainerScreen<ContainerArc
             setFocused(textBoxFilter);
         }
 
-        this.previous = addRenderableWidget(Button.builder(Component.empty(), (button) -> inv.previousPage())
+        //These buttons are invisible: their icons are baked into the GUI texture (and drawn on hover by renderIfHovered),
+        //so they must not be registered as renderables. addWidget only files them into children/narratables, whereas
+        //addRenderableWidget would let Button$Plain draw the vanilla button sprite + empty label over the baked art.
+        this.previous = addWidget(Button.builder(Component.empty(), (button) -> inv.previousPage())
                 .pos(leftPos + 7, topPos + 20)
                 .size(18, 18)
                 .build());
-        this.next = addRenderableWidget(Button.builder(Component.empty(), (button) -> inv.nextPage())
+        this.next = addWidget(Button.builder(Component.empty(), (button) -> inv.nextPage())
                 .pos(leftPos + 151, topPos + 20)
                 .size(18, 18)
                 .build());
-        this.rotate = addRenderableWidget(Button.builder(Component.empty(), (button) -> {
+        this.rotate = addWidget(Button.builder(Component.empty(), (button) -> {
                     menu.action(shiftDown() ? PacketArcaneTransmutationTabletSmallButton.Action.ROTATE_CC : PacketArcaneTransmutationTabletSmallButton.Action.ROTATE);
                 })
                 .pos(leftPos - 71, topPos + 16)
                 .size(9, 9)
                 .build());
-        this.balance = addRenderableWidget(Button.builder(Component.empty(), (button) -> {
+        this.balance = addWidget(Button.builder(Component.empty(), (button) -> {
                     menu.action(shiftDown() ? PacketArcaneTransmutationTabletSmallButton.Action.SPREAD : PacketArcaneTransmutationTabletSmallButton.Action.BALANCE);
                 })
                 .pos(leftPos - 71, topPos + 26)
                 .size(9, 9)
                 .build());
-        this.search = addRenderableWidget(Button.builder(Component.empty(), (button) -> {
+        this.search = addWidget(Button.builder(Component.empty(), (button) -> {
                     ModConfigSpec.ConfigValue<SearchType> config = Config.client.searchType;
                     config.set(config.get().next());
                     config.save();
@@ -90,7 +93,7 @@ public class GUIArcaneTransmutationTablet extends PEContainerScreen<ContainerArc
                 .pos(leftPos - 71, topPos + 36)
                 .size(9, 9)
                 .build());
-        this.clear = addRenderableWidget(Button.builder(Component.empty(), (button) -> {
+        this.clear = addWidget(Button.builder(Component.empty(), (button) -> {
                     menu.action(shiftDown() ? PacketArcaneTransmutationTabletSmallButton.Action.CLEAR_FORCE : PacketArcaneTransmutationTabletSmallButton.Action.CLEAR);
                 })
                 .pos(leftPos - 71, topPos + 61)

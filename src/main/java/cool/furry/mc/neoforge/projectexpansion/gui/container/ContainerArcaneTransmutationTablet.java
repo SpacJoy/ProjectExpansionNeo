@@ -311,6 +311,19 @@ public class ContainerArcaneTransmutationTablet extends PEHandContainer {
     @Override
     public void clicked(int slotId, int dragType, net.minecraft.world.inventory.ContainerInput clickType, Player player) {
         if (clickType == net.minecraft.world.inventory.ContainerInput.QUICK_MOVE) skipRefill = true;
+        //Plain clicking the crafting output ejects the product and lets PXResultSlot#refillAfterTake pull the next
+        //batch from the tablet, which is how the 1.21.1 tablet behaved. Shift clicking keeps the vanilla path of
+        //moving the result into the inventory, and skipRefill keeps it from refilling.
+        if (clickType == net.minecraft.world.inventory.ContainerInput.PICKUP && dragType == 0 && slotId == RESULT
+                && getCarried().isEmpty() && tryGetSlot(slotId) instanceof PXResultSlot resultSlot && resultSlot.hasItem()) {
+            //safeTake runs Slot#remove and ResultSlot#onTake, so the grid is consumed, achievements fire and
+            //refillAfterTake pulls the next batch from the tablet
+            ItemStack produced = resultSlot.safeTake(resultSlot.getItem().getCount(), Integer.MAX_VALUE, player);
+            if (!produced.isEmpty() && transmutationInventory.isServer()) {
+                player.drop(produced, false, net.minecraft.util.Prediction.SERVER_ONLY);
+            }
+            return;
+        }
         super.clicked(slotId, dragType, clickType, player);
         if (clickType == net.minecraft.world.inventory.ContainerInput.QUICK_MOVE) skipRefill = false;
     }

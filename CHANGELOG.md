@@ -4,6 +4,17 @@
 
 ***
 
+# V26.3-1.2.2 (2026-11-12)
+
+**奥术转换桌的合成产物恢复「点一下就丢出并自动补货」，隐藏按钮不再被原版底图盖住**\
+Full Changelog (相对于 26.3-1.2.1): [https://github.com/SpacJoy/ProjectExpansionNeo/compare/26.3-1.2.1...26.3-1.2.2](https://github.com/SpacJoy/ProjectExpansionNeo/compare/26.3-1.2.1...26.3-1.2.2)
+
+## 🐛 修复
+
+- **点击合成产物会真的把产物取出来丢到地上，随后自动补货**：1.21.1 线的转换桌点一下产物就直接抛出来，移植到 26.3 时 `clicked` 只留了 `skipRefill` 的开关，那条显式丢弃产物的路径丢了，于是产物停在槽里既进不了背包也不掉出来。现在普通左键点结果槽且光标为空时，用 `ResultSlot#safeTake` 取走产物再 `player.drop`，`safeTake` 内部会走 `Slot#remove` 与 `ResultSlot#onTake`，所以合成格正常消耗、成就正常触发，`PXResultSlot#refillAfterTake` 也会照旧从转换桌扣 EMC 补下一批。Shift 点击维持原样：直接进背包、不丢出也不补货。
+- **奥术转换桌的翻页箭头和左侧四个图标重新可见**：那些按钮的 message 是 `Component.empty()`，图标本来就烘焙在 GUI 贴图里，1.21.1 用 `addWidget` 只注册输入、不注册渲染。移植时改成了 `addRenderableWidget`，而 26.3 的 `Button$Plain#extractContents` 会先画原版按钮底图再画（空的）文字，于是灰底把贴图里的箭头盖掉了。现在这六个按钮退回 `addWidget`；搜索框仍走 `addRenderableWidget`，它需要正常绘制。
+
+
 # V26.3-1.2.1 (2026-11-08)
 
 **EMC 单位跟随 ProjectEF 的切换设置**\
