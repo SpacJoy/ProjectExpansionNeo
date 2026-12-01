@@ -141,6 +141,12 @@ jobs:
             echo "changelog-body.md: $(wc -l < changelog-body.md) 行(来自 CHANGELOG)"
           fi
 
+          # 版本节标题后面本身有一行空行,连同结尾空行一起去掉,免得正文开头多出空白
+          if [ -f changelog-body.md ]; then
+            sed -i -e '/./,$!d' changelog-body.md
+            printf '%s\n' "$(cat changelog-body.md)" > changelog-body.tmp && mv changelog-body.tmp changelog-body.md
+          fi
+
           # 没有可用章节时退回提交列表。
           if [ ! -s changelog-body.md ]; then
             if [ -n "$PREV_TAG" ]; then
