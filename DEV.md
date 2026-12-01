@@ -92,54 +92,40 @@ Java 修改至少执行编译；涉及事务、燃料、注册或网络的修改
 ## GitHub Release 发布
 
 发布工作流位于 [`.github/workflows/release.yml`](.github/workflows/release.yml)，
-从同级 ProjectE 的 Release 工作流迁移，保留 DeepSeek 更新日志生成功能。
-发布辅助逻辑在 [`.github/scripts/release.mjs`](.github/scripts/release.mjs)，使用 Node.js 24 内置 API，不需要安装 npm 依赖。
+与同级 ProjectEF 的 Release 工作流同构：一个作业里完成构建、生成正文、创建 Release，逻辑全在 workflow 的 bash 步骤内，
+没有需要单独维护的 Node 辅助脚本。
 
 ### 配置与触发
 
-- 在仓库 **Settings → Secrets and variables → Actions** 中设置 Secret `DEEPSEEK_API_KEY`，启用英文 AI 更新日志。
-  调用 [DeepSeek Responses API](https://api-docs.deepseek.com/guides/responses_api)（`POST https://api.deepseek.com/responses`），不使用 Chat Completions。
-  可选的 Repository Variable `DEEPSEEK_MODEL` 覆盖模型名，默认使用该接口文档列出的 `deepseek-flash`。
-  只提取已完成的 assistant 消息中的 `output_text`，不把 reasoning 内容作为发布正文；拒绝或未完成的响应使用英文兜底。
-  设置密钥后，工作流会将发布范围内的提交标题发送到 DeepSeek；不会发送源代码、差异或密钥内容。
-- 推荐使用 `<minecraft_version>-<mod_version>` 格式的 tag，例如 `1.21.1-1.1.1`，与发布 JAR 和 `updates.json` 的格式一致。
-  同时兼容 `1.1.1` 和 `v1.1.1`，不支持预发布后缀；每次版本只选择一种 tag 格式。
+- 在仓库 **Settings → Secrets and variables → Actions** 中设置 Secret `DEEPSEEK_API_KEY`，启用中文 AI 更新日志。
+  调用 [DeepSeek Chat Completions](https://api-docs.deepseek.com/)（`POST https://api.deepseek.com/chat/completions`），模型写死为 `deepseek-v4-flash`。
+  设置密钥后，工作流会把当前版本的更新素材（CHANGELOG 版本节或提交标题）发送到 DeepSeek；不会发送源代码、差异或密钥内容。
+- tag 使用 `<minecraft_version>-<mod_version>` 格式，例如 `26.3-1.2.3`，与构建产物文件名一致。
+  同时兼容 `1.2.3` 和 `v1.2.3`，不支持预发布后缀；每次版本只选择一种 tag 格式。
 - 推送匹配格式的 tag 会自动触发。也可以在 Actions 的 **Release → Run workflow** 中，
-  将 `version` 填为**已存在**的 tag。工作流不会创建 tag；目标 tag 必须包含本工作流和辅助脚本。
-- 发布前先更新 `gradle.properties` 的 `mod_version`，同步维护 README 中的安装示例及 `updates.json`。
-  工作流会核对 tag、Minecraft 版本、源码提交及 JAR 内的 `fabric.mod.json`，不一致时停止发布。
+  将 `version` 填为**已存在**的 tag。工作流不会创建 tag；目标 tag 必须包含本工作流。
+- 发布前先更新 `gradle.properties` 的 `mod_version`，并在 `CHANGELOG.md` 补上对应版本节。
+  工作流会核对 tag 与 `gradle.properties` 推导出的版本是否一致，不一致时停止发布。
 
-### 发布流程与保护
+### 发布流程
 
-1. 只读构建作业使用 Java 21、项目 Gradle Wrapper 和 `.gradle_home/` 缓存。
-   Gradle Action 校验 Wrapper，并管理依赖缓存；配置缓存不会在未配置加密密钥时上传。
-   tag 缓存只能供同一 tag 的重跑使用，不能在不同 tag 之间共享。
-2. 执行完整 `build` 和无界面 GameTest；任一步失败都不会发布。测试报告保留 14 天。
-3. 从最近的祖先发布 tag 收集提交；首次发布使用完整历史。忽略无关 tag 和其他 Minecraft 版本的复合 tag。
-   DeepSeek 提示词与 Release 的安装说明、文件说明统一使用英文。
-   摘要请求显式使用 `reasoning.effort=none`，输出预算为 4096 tokens，避免默认推理先耗尽输出预算。
-   允许已知英文分类标题的大小写和 Markdown 层级差异，统一格式后发布。
-4. 未设置密钥、输入过大、请求超时、HTTP 错误或响应无效时，使用英文兜底说明及提交历史链接，
-   **不直接复制可能为中文的提交消息**。超时为 90 秒；空内容、截断响应和含中日韩文字的结果不会作为 AI 摘要发布。
-   兜底会产生 GitHub Actions warning，明确区分 `HTTP_ERROR`（含状态码）、`TIMEOUT`、`OUTPUT_TOKEN_LIMIT`、
-   `MISSING_OUTPUT_TEXT`、`INVALID_HEADINGS` 等原因；token 耗尽时显示可用的输出及推理 token 数。
-   不输出原始响应、推理内容、密钥或任意服务器错误文本。作业成功只表示发布成功，不代表 AI 摘要生成成功。
-   英文校验允许不可翻译的专有名词（如中文模组名）少量出现在英文句子中：
-   含中日韩文字的行仍必须有英文单词，全文中日韩字符不超过 40 个，否则判定为非英文摘要。
-5. 仅上传精确匹配当前版本的正式 JAR、源码 JAR 和 `SHA256SUMS`，不使用宽泛的 JAR 通配符。
-   Release 安装说明明确要求 ProjectEF Neo 和 Fabric API，不将前置内嵌依赖误写成本扩展内嵌。
-6. 发布作业才获得 `contents: write`；它校验产物校验和及远端 tag 指向，且不执行项目构建或调用 AI。
-   已存在的 Release 不会被覆盖。同一 tag 的发布串行执行，不中断正在发布的运行。
+1. 检出目标 tag（dispatch 时按输入解析），使用 Java 25、项目 Gradle Wrapper 和 `.gradle_home/` 缓存。
+   Java 25 由 `gradle/gradle-daemon-jvm.properties` 声明，Gradle 本身与编译工具链都要求 25，两处必须一致。
+2. 执行完整 `build`，并校验 `build/libs/ProjectExpansionNeo-<mc>-<mod>.jar` 存在；失败则不发布。
+3. 更新日志素材按以下顺序取：手写 `release-notes/<tag>.md` 优先；否则从 `CHANGELOG.md` 抽出当前版本那一节
+   （去掉 `Full Changelog` 行，Release 页面自带对比链接）；都没有时退回上一个 tag 以来的提交列表。
+4. 有密钥且用的不是手写稿时交给 DeepSeek 整理成面向玩家的中文列表；请求失败或响应异常时回退到原始素材，不阻断发布。
+5. 组装正文：AI 摘要 + 安装说明（Java 25 / Fabric Loader / Fabric API / ProjectEF Neo 前置）+ 产物说明表。
+   产物表由 `build/libs` 实际文件驱动，主 jar 置顶，源码 jar 标注「玩家不要下载」。
+6. 用 `softprops/action-gh-release` 创建 Release 并上传 `ProjectExpansionNeo-*.jar`。
 
-原始提交来源和最终摘要作为 Actions artifact 保留 14 天，发布包保留 7 天；不会保存 API 请求、响应或密钥。
 如果同一发布已经成功，重跑会因 Release 已存在而失败；修改已发布内容需单独人工处理。
-已发布 tag 固定了当时的源码；只更新 `main` 后重跑旧 tag，仍会执行旧脚本。
-不要为修复说明而移动已发布 tag；应使用修复后的工具重新生成说明，审核后单独更新 Release 正文。
+已发布 tag 固定了当时的源码；只更新分支后重跑旧 tag，仍会执行旧版工作流。
+不要为修复说明而移动已发布 tag；应审核后单独更新 Release 正文。
 
-仅检查发布逻辑、不调用 AI 或创建 Release：
+只检查工作流语法、不构建也不创建 Release：
 
 ```sh
-node --test .github/scripts/release.test.mjs
 actionlint .github/workflows/release.yml
 ```
 
