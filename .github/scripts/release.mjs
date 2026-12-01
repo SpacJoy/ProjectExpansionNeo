@@ -185,14 +185,14 @@ export function renderReleaseBody(metadata, summary, assets) {
     const rows = assets.map(asset => `| \`${asset.name}\` | ${(asset.size / 1024).toFixed(1)} KiB | ${asset.description} |`).join('\n');
     return `## ProjectExpansionNeo ${metadata.tag}
 
-For Minecraft ${metadata.minecraft} · Fabric · Java 21
+For Minecraft ${metadata.minecraft} · Fabric · Java 25
 
 ${summary.trim()}
 
 ### Installation
 
-1. Install Java 21, [Fabric Loader](https://fabricmc.net/use/) ${metadata.loader} or newer, and [Fabric API](https://modrinth.com/mod/fabric-api) for Minecraft ${metadata.minecraft}.
-2. Install the full [ProjectEF Neo ${metadata.projectef} JAR](https://github.com/wchiway/ProjectEF/releases/tag/${metadata.projectef}) for Minecraft ${metadata.minecraft} / Fabric. Do not use its API or sources JAR.
+1. Install Java 25, [Fabric Loader](https://fabricmc.net/use/) ${metadata.loader} or newer, and [Fabric API](https://modrinth.com/mod/fabric-api) for Minecraft ${metadata.minecraft}.
+2. Install the full [ProjectEF Neo ${metadata.projectef} JAR](https://github.com/SpacJoy/ProjectEF/releases/tag/${metadata.projectef}) for Minecraft ${metadata.minecraft} / Fabric. Do not use its API or sources JAR.
 3. Place \`${metadata.mainJar}\` in your instance's \`mods/\` directory alongside those dependencies.
 
 Forge Config API Port and the permissions library are bundled by ProjectEF Neo, not by this expansion; separate installation is unnecessary.

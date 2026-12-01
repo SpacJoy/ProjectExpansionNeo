@@ -4,6 +4,31 @@
 
 ***
 
+# V26.3-1.2.3 (2026-12-01)
+
+**村民交易可以直接用 EMC 付材料，不用再把东西先凑进背包**
+Full Changelog (相对于 26.3-1.2.2): [https://github.com/SpacJoy/ProjectExpansionNeo/compare/26.3-1.2.2...26.3-1.2.3](https://github.com/SpacJoy/ProjectExpansionNeo/compare/26.3-1.2.2...26.3-1.2.3)
+
+## ✨ 新增
+
+- **交易时自动用 EMC 补付款格**：背包里（或饰品槽里）带着便携式转化桌、奥术转化桌时，选中一项交易就会把付款格缺的材料按 EMC 单价买进来，价格从你的 EMC 余额里扣。原来得先把材料准备好、拿在手里或者塞进背包，现在只要 EMC 够、并且认识这件材料（开启了「交易需要知识」时），点一下交易项就行。
+- **按住 Shift 点交易项直接填满付款格**：一次填到「堆叠上限」和「这项交易还能换几次 × 单次用量」两者中较小的那个数。剩余次数超过一堆时，付款格装到堆叠上限为止，剩下的次数再点几次即可。
+- **Fast Trading 的自动交易也能用 EMC 付**：开着 Fast Trading 的自动循环时，材料不再必须真的在背包里。只对 Fast Trading 的 `DEFAULT` 自动填充模式生效——`STRICT` 模式走的是另一条填槽路径，压根不经过 EMC 填充。
+- **转化桌装在饰品槽里同样生效**：ProjectExpansionNeo 自己定义的 `chest/transmutation_tablet` 饰品槽里的桌子，和背包里的同等对待，不用非得拿在手上。
+
+## 🐛 修复
+
+- **打开交易界面时 Fast Trading 按钮不会自己点亮了**：之前刚打开界面、还没选过任何交易时，按钮就对着第一项交易亮起来，一点就自动换第 0 项。原因是 Fast Trading 始终拿 `shopItem` 的初值 0 当作当前交易，而原版按钮只是因为付款格没材料才显灰。现在只有玩家真的点过某一项交易之后，EMC 支付才会介入。
+
+## 🛠️ 其它
+
+- 新增两个配置项：`villagerTradeEmcFill`（交易是否允许用 EMC 付材料）与 `villagerTradeEmcFillFastTrading`（是否允许 Fast Trading 使用它），默认都开。
+- 发版流水线修了三处让它能在 26.3 线上跑起来的问题：CI 的 JDK 从 21 换成 25；Gradle daemon 的 JDK 要求改用 `gradle/gradle-daemon-jvm.properties`（不再写死本机路径）；ProjectEF 的依赖与安装链接指向真正发布了 26.3 产物的 `SpacJoy/ProjectEF`。
+- 版本号升到 1.2.3
+
+***
+
+
 # V26.3-1.2.2 (2026-11-12)
 
 **奥术转换桌的合成产物恢复「点一下就丢出并自动补货」，隐藏按钮不再被原版底图盖住**\
