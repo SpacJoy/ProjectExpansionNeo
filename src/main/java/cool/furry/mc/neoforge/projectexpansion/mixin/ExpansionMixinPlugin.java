@@ -11,7 +11,9 @@ public final class ExpansionMixinPlugin implements IMixinConfigPlugin {
     @Override public void onLoad(String mixinPackage) {}
     @Override public String getRefMapperConfig() { return null; }
     @Override public boolean shouldApplyMixin(String targetClassName, String mixinClassName) {
-        return !mixinClassName.endsWith("CollectorRecipeCategoryMixin") || FabricLoader.getInstance().isModLoaded("jei");
+        if (mixinClassName.endsWith("CollectorRecipeCategoryMixin")) return FabricLoader.getInstance().isModLoaded("jei");
+        if (mixinClassName.endsWith("FastTradingPaymentMixin")) return FabricLoader.getInstance().isModLoaded("fasttrading");
+        return true;
     }
     @Override public void acceptTargets(Set<String> myTargets, Set<String> otherTargets) {}
     @Override public List<String> getMixins() { return null; }

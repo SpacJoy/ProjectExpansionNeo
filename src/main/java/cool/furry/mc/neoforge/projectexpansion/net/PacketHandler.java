@@ -11,6 +11,7 @@ public final class PacketHandler {
     public PacketHandler() {
         server(PacketArcaneTransmutationTabletRecipeTransfer.TYPE, PacketArcaneTransmutationTabletRecipeTransfer.STREAM_CODEC);
         server(PacketArcaneTransmutationTabletSmallButton.TYPE, PacketArcaneTransmutationTabletSmallButton.STREAM_CODEC);
+        server(PacketFillPaymentSlotsWithEmc.TYPE, PacketFillPaymentSlotsWithEmc.STREAM_CODEC);
         server(PacketCreateTeleportLocation.TYPE, PacketCreateTeleportLocation.STREAM_CODEC);
         server(PacketDeleteTeleportLocation.TYPE, PacketDeleteTeleportLocation.STREAM_CODEC);
         server(PacketOpenTransmutationTablet.TYPE, PacketOpenTransmutationTablet.STREAM_CODEC);

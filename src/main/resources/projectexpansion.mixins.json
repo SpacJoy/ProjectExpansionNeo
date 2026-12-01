@@ -11,6 +11,8 @@
     "KnowledgeSyncEmcPKTMixin",
     "KnowledgeSyncInputsAndLocksPKTMixin",
     "KnowledgeSyncPKTMixin",
+    "MerchantScreenEmcFillMixin",
+    "FastTradingPaymentMixin",
     "CollectorRecipeCategoryMixin"
   ],
   "mixins": [
@@ -29,6 +31,7 @@
     "FurnaceFuelMixin",
     "MatterFurnaceFuelMixin",
     "SlotPredicatesMixin",
+    "MerchantEmcFillMixin",
     "ProjectEInitializationMixin"
   ],
   "injectors": {
