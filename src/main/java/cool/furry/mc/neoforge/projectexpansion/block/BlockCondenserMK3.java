@@ -75,7 +75,7 @@ public class BlockCondenserMK3 extends BaseEntityBlock implements SimpleWaterlog
     @Override
     public void addTooltip(ItemStack stack, Consumer<Component> tooltip) {
         tooltip.accept(Lang.Blocks.CONDENSER_MK3_TOOLTIP2.translateColored(ChatFormatting.GRAY));
-        tooltip.accept(Lang.SEE_WIKI.translateColored(ChatFormatting.AQUA));
+        tooltip.accept(Lang.SEE_README.translateColored(ChatFormatting.AQUA));
     }
 
     @Override

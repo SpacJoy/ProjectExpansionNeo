@@ -109,7 +109,6 @@ can override each node individually.
 | `/px setowner <pos> <player>` | Reassign the owner of a block (collector, relay, …) | OP 2 |
 | `/px reloademc` | Reload the EMC mapping; requires `enableReloadEMCCommand` | OP 2 |
 | `/px dumpfuelmap` | Print the fuel map (EMC, delta, percentage, index) | Everyone |
-| `/px wiki` | Print a clickable link to the wiki | Everyone |
 
 The alchemical book subcommands work like this:
 
@@ -186,7 +185,6 @@ Everything this mod does with ProjectEF Neo + goes through its public API; none 
 ## Reporting issues
 
 - [Issues](https://github.com/SpacJoy/ProjectExpansionNeo-plus/issues) — crashes, errors, wrong behaviour
-- [Upstream wiki](https://github.com/wchiway/ProjectExpansionNeo/wiki) — gameplay documentation (also reachable in game via `/px wiki`)
 
 When reporting a crash, attach the full log from `crash-reports/` and a screenshot of your `mods/` folder.
 The last few lines of a log are usually not enough to pin down a cause.

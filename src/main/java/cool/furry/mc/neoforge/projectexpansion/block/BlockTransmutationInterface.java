@@ -63,7 +63,7 @@ public class BlockTransmutationInterface extends Block implements EntityBlock, I
     @Override
     public void addTooltip(ItemStack stack, Consumer<Component> tooltip) {
         tooltip.accept(Lang.Blocks.TRANSMUTATION_INTERFACE_TOOLTIP.translateColored(ChatFormatting.GRAY));
-        tooltip.accept(Lang.SEE_WIKI.translateColored(ChatFormatting.AQUA));
+        tooltip.accept(Lang.SEE_README.translateColored(ChatFormatting.AQUA));
     }
 
     @Override

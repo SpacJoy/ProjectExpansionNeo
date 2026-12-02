@@ -43,7 +43,7 @@ public class BlockCompactSun extends Block implements IMatterBlock, IHasBlockToo
     public void addTooltip(ItemStack stack, Consumer<Component> tooltip) {
         tooltip.accept(Lang.Blocks.COMPACT_SUN_TOOLTIP.translateColored(ChatFormatting.GRAY));
         tooltip.accept(Lang.Blocks.COMPACT_SUN_TOOLTIP2.translateColored(ChatFormatting.GRAY, Util.getSunBonus()));
-        tooltip.accept(Lang.SEE_WIKI.translateColored(ChatFormatting.AQUA));
+        tooltip.accept(Lang.SEE_README.translateColored(ChatFormatting.AQUA));
     }
 
     @Override

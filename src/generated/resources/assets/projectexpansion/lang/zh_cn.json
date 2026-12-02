@@ -577,7 +577,7 @@
 	"enchantment.projectexpansion.alchemical_collection.desc": "挖掘任何具备 EMC 价值的方块时，将其产物直接转化为 EMC 存入账户。",
 	"text.projectexpansion.wip": "开发中内容！",
 	"text.projectexpansion.provider_error": "获取 ProjectE 数据提供程序失败。",
-	"text.projectexpansion.see_wiki": "请参阅 GitHub 上的 Wiki 获取详细说明。",
+	"text.projectexpansion.see_readme": "详见 README。",
 	"text.projectexpansion.cost": "消耗：%s",
 	"text.projectexpansion.not_owner": "该方块不属于您，其归属于 %s。",
 	"text.projectexpansion.nbt_filter.disable": "NBT 过滤：已禁用",

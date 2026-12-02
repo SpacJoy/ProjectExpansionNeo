@@ -17,7 +17,6 @@ public class CommandRegistry {
                 .then(CommandKnowledge.getArguments(buildContext))
                 .then(CommandDumpFuelMap.getArguments())
                 .then(CommandDevTest.getArguments())
-                .then(CommandWiki.getArguments())
                 .then(CommandSetOwner.getArguments())
                 .then(CommandReloadEMC.getArguments())
         );

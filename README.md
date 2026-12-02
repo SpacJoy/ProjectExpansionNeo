@@ -107,7 +107,6 @@ ProjectEF Neo + 内嵌提供 Forge Config API Port 和权限库，无需单独�
 | `/px setowner <坐标> <玩家>` | 把方块（收集器、继电器等）的所有者改成指定玩家 | OP 2 |
 | `/px reloademc` | 重载 EMC 映射表，需 `enableReloadEMCCommand` 开启 | OP 2 |
 | `/px dumpfuelmap` | 打印燃料映射表（EMC、差值、百分比、序号） | 所有人 |
-| `/px wiki` | 输出可点击的 Wiki 链接 | 所有人 |
 
 炼金书的坐标子命令具体用法：
 
@@ -183,7 +182,6 @@ ProjectEF Neo + 内嵌提供 Forge Config API Port 和权限库，无需单独�
 ## 反馈问题
 
 - [Issues](https://github.com/SpacJoy/ProjectExpansionNeo-plus/issues) —— 崩溃、报错、行为异常
-- [上游 Wiki](https://github.com/wchiway/ProjectExpansionNeo/wiki) —— 玩法说明（游戏内 `/px wiki` 也是这个地址）
 
 反馈崩溃时请附上 `crash-reports/` 里的完整日志与 `mods/` 目录截图，只贴最后几行通常定位不到原因。
 

@@ -88,7 +88,7 @@ public class BlockAdvancedAlchemicalChest extends HorizontalDirectionalBlock imp
 	@Override
 	public void addTooltip(ItemStack stack, Consumer<Component> tooltip) {
 		tooltip.accept(Lang.Blocks.ADVANCED_ALCHEMICAL_CHEST_TOOLTIP.translateColored(ChatFormatting.GRAY));
-		tooltip.accept(Lang.SEE_WIKI.translateColored(ChatFormatting.AQUA));
+		tooltip.accept(Lang.SEE_README.translateColored(ChatFormatting.AQUA));
 	}
 
 	@Override
