@@ -2,8 +2,8 @@
 
 # 等价交换Neo+扩展（ProjectExpansionNeo+）
 
-<a href="https://github.com/SpacJoy/ProjectExpansionNeo/releases"><img src="https://img.shields.io/github/v/release/SpacJoy/ProjectExpansionNeo?logo=github&label=Latest%20Release" alt="Latest Release"></a>
-<a href="https://github.com/SpacJoy/ProjectExpansionNeo/blob/26.3/LICENSE"><img src="https://img.shields.io/github/license/SpacJoy/ProjectExpansionNeo?label=License" alt="License"></a>
+<a href="https://github.com/SpacJoy/ProjectExpansionNeo-plus/releases"><img src="https://img.shields.io/github/v/release/SpacJoy/ProjectExpansionNeo-plus?logo=github&label=Latest%20Release" alt="Latest Release"></a>
+<a href="https://github.com/SpacJoy/ProjectExpansionNeo-plus/blob/26.3/LICENSE"><img src="https://img.shields.io/github/license/SpacJoy/ProjectExpansionNeo-plus?label=License" alt="License"></a>
 <a href="https://github.com/deepseek-ai/deepseek-harness"><img src="https://img.shields.io/badge/powered_by-dsh-4D6BFE?style=flat-square&logo=deepseek&logoColor=white" alt="powered by dsh"></a>
 
 **等价交换Neo+扩展**（英文名 **ProjectExpansionNeo+**）是面向 **Minecraft 26.3 / Fabric** 的 [ProjectEF Neo +](https://github.com/SpacJoy/ProjectEF) 扩展，
@@ -15,7 +15,7 @@
 > 不是 `-api.jar` 或 `-sources.jar`。
 
 > **当前分支面向 Minecraft 26.3。**
-> 由 [SpacJoy](https://github.com/SpacJoy/ProjectExpansionNeo) 从 [wchiway/ProjectExpansionNeo](https://github.com/wchiway/ProjectExpansionNeo) fork 后移植。
+> 由 [SpacJoy](https://github.com/SpacJoy/ProjectExpansionNeo-plus) 从 [wchiway/ProjectExpansionNeo](https://github.com/wchiway/ProjectExpansionNeo) fork 后移植。
 > 与 1.21.1 分支的差异见下方「本分支改动」。
 
 快速跳转：[版本一览](#版本一览) · [主要内容](#主要内容) · [安装](#安装) · [命令](#命令) · [配置](#配置) · [本分支改动](#本分支改动)
@@ -182,7 +182,7 @@ ProjectEF Neo + 内嵌提供 Forge Config API Port 和权限库，无需单独�
 
 ## 反馈问题
 
-- [Issues](https://github.com/SpacJoy/ProjectExpansionNeo/issues) —— 崩溃、报错、行为异常
+- [Issues](https://github.com/SpacJoy/ProjectExpansionNeo-plus/issues) —— 崩溃、报错、行为异常
 - [上游 Wiki](https://github.com/wchiway/ProjectExpansionNeo/wiki) —— 玩法说明（游戏内 `/px wiki` 也是这个地址）
 
 反馈崩溃时请附上 `crash-reports/` 里的完整日志与 `mods/` 目录截图，只贴最后几行通常定位不到原因。
@@ -202,7 +202,7 @@ ProjectEF Neo + 内嵌提供 Forge Config API Port 和权限库，无需单独�
 - [上游 Project Expansion](https://github.com/DonovanDMC/ProjectExpansion) —— 原始 NeoForge 模组
 - [wchiway/ProjectEF](https://github.com/wchiway/ProjectEF) —— 上游 ProjectEF（1.21.1 分支）
 - [SpacJoy/ProjectEF](https://github.com/SpacJoy/ProjectEF) —— 本分支依赖的 26.3 版 ProjectEF
-- [本分支仓库（Minecraft 26.3）](https://github.com/SpacJoy/ProjectExpansionNeo)
+- [本分支仓库（Minecraft 26.3）](https://github.com/SpacJoy/ProjectExpansionNeo-plus)
 
 本项目保留上游代码、资源与作者署名，采用 [MIT 许可证](LICENSE)。
 这是非官方扩展，不由 ProjectE 原项目提供支持。

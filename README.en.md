@@ -2,8 +2,8 @@
 
 # ProjectExpansionNeo+
 
-<a href="https://github.com/SpacJoy/ProjectExpansionNeo/releases"><img src="https://img.shields.io/github/v/release/SpacJoy/ProjectExpansionNeo?logo=github&label=Latest%20Release" alt="Latest Release"></a>
-<a href="https://github.com/SpacJoy/ProjectExpansionNeo/blob/26.3/LICENSE"><img src="https://img.shields.io/github/license/SpacJoy/ProjectExpansionNeo?label=License" alt="License"></a>
+<a href="https://github.com/SpacJoy/ProjectExpansionNeo-plus/releases"><img src="https://img.shields.io/github/v/release/SpacJoy/ProjectExpansionNeo-plus?logo=github&label=Latest%20Release" alt="Latest Release"></a>
+<a href="https://github.com/SpacJoy/ProjectExpansionNeo-plus/blob/26.3/LICENSE"><img src="https://img.shields.io/github/license/SpacJoy/ProjectExpansionNeo-plus?label=License" alt="License"></a>
 <a href="https://github.com/deepseek-ai/deepseek-harness"><img src="https://img.shields.io/badge/powered_by-dsh-4D6BFE?style=flat-square&logo=deepseek&logoColor=white" alt="powered by dsh"></a>
 
 **ProjectExpansionNeo+** is an expansion for [ProjectEF Neo +](https://github.com/SpacJoy/ProjectEF) on **Minecraft 26.3 / Fabric**.
@@ -15,7 +15,7 @@ Ported from the NeoForge version of Project Expansion, it adds more options for 
 > and download `ProjectEF-26.3-PE1.4.8.jar` — not the `-api.jar` or `-sources.jar` asset.
 
 > **This branch targets Minecraft 26.3.**
-> It is a port of the 1.21.1 line by [SpacJoy](https://github.com/SpacJoy/ProjectExpansionNeo),
+> It is a port of the 1.21.1 line by [SpacJoy](https://github.com/SpacJoy/ProjectExpansionNeo-plus),
 > forked from [wchiway/ProjectExpansionNeo](https://github.com/wchiway/ProjectExpansionNeo).
 > The differences from the 1.21.1 branch are listed under [Changes in this branch](#changes-in-this-branch).
 
@@ -185,7 +185,7 @@ Everything this mod does with ProjectEF Neo + goes through its public API; none 
 
 ## Reporting issues
 
-- [Issues](https://github.com/SpacJoy/ProjectExpansionNeo/issues) — crashes, errors, wrong behaviour
+- [Issues](https://github.com/SpacJoy/ProjectExpansionNeo-plus/issues) — crashes, errors, wrong behaviour
 - [Upstream wiki](https://github.com/wchiway/ProjectExpansionNeo/wiki) — gameplay documentation (also reachable in game via `/px wiki`)
 
 When reporting a crash, attach the full log from `crash-reports/` and a screenshot of your `mods/` folder.
@@ -206,7 +206,7 @@ See the [development guide (Chinese)](DEV.md) for building, development setup, r
 - [Upstream Project Expansion](https://github.com/DonovanDMC/ProjectExpansion) — the original NeoForge mod
 - [wchiway/ProjectEF](https://github.com/wchiway/ProjectEF) — upstream ProjectEF (1.21.1 line)
 - [SpacJoy/ProjectEF](https://github.com/SpacJoy/ProjectEF) — the 26.3 ProjectEF this branch depends on
-- [This branch (Minecraft 26.3)](https://github.com/SpacJoy/ProjectExpansionNeo)
+- [This branch (Minecraft 26.3)](https://github.com/SpacJoy/ProjectExpansionNeo-plus)
 
 This project retains upstream code, assets, and author attribution and is licensed under the [MIT License](LICENSE).
 It is an unofficial expansion and is not supported by the original ProjectE project.

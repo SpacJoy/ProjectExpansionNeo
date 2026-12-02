@@ -7,7 +7,7 @@
 # V26.3-1.2.3 (2026-12-01)
 
 **村民交易可以直接用 EMC 付材料，不用再把东西先凑进背包**
-Full Changelog (相对于 26.3-1.2.2): [https://github.com/SpacJoy/ProjectExpansionNeo/compare/26.3-1.2.2...26.3-1.2.3](https://github.com/SpacJoy/ProjectExpansionNeo/compare/26.3-1.2.2...26.3-1.2.3)
+Full Changelog (相对于 26.3-1.2.2): [https://github.com/SpacJoy/ProjectExpansionNeo-plus/compare/26.3-1.2.2...26.3-1.2.3](https://github.com/SpacJoy/ProjectExpansionNeo-plus/compare/26.3-1.2.2...26.3-1.2.3)
 
 ## ✨ 新增
 
@@ -32,7 +32,7 @@ Full Changelog (相对于 26.3-1.2.2): [https://github.com/SpacJoy/ProjectExpans
 # V26.3-1.2.2 (2026-11-12)
 
 **奥术转换桌的合成产物恢复「点一下就丢出并自动补货」，隐藏按钮不再被原版底图盖住**\
-Full Changelog (相对于 26.3-1.2.1): [https://github.com/SpacJoy/ProjectExpansionNeo/compare/26.3-1.2.1...26.3-1.2.2](https://github.com/SpacJoy/ProjectExpansionNeo/compare/26.3-1.2.1...26.3-1.2.2)
+Full Changelog (相对于 26.3-1.2.1): [https://github.com/SpacJoy/ProjectExpansionNeo-plus/compare/26.3-1.2.1...26.3-1.2.2](https://github.com/SpacJoy/ProjectExpansionNeo-plus/compare/26.3-1.2.1...26.3-1.2.2)
 
 ## 🐛 修复
 
@@ -43,7 +43,7 @@ Full Changelog (相对于 26.3-1.2.1): [https://github.com/SpacJoy/ProjectExpans
 # V26.3-1.2.1 (2026-11-08)
 
 **EMC 单位跟随 ProjectEF 的切换设置**\
-Full Changelog (相对于 26.3-1.2.0): [https://github.com/SpacJoy/ProjectExpansionNeo/compare/26.3-1.2.0...26.3-1.2.1](https://github.com/SpacJoy/ProjectExpansionNeo/compare/26.3-1.2.0...26.3-1.2.1)
+Full Changelog (相对于 26.3-1.2.0): [https://github.com/SpacJoy/ProjectExpansionNeo-plus/compare/26.3-1.2.0...26.3-1.2.1](https://github.com/SpacJoy/ProjectExpansionNeo-plus/compare/26.3-1.2.0...26.3-1.2.1)
 
 ## 🐛 修复
 
@@ -64,7 +64,7 @@ Full Changelog (相对于 26.3-1.2.0): [https://github.com/SpacJoy/ProjectExpans
 # V26.3-1.2.0 (2026-11-02)
 
 **首个 26.3 版本**\
-Full Changelog (相对于 1.21.1-1.1.1): [https://github.com/SpacJoy/ProjectExpansionNeo/compare/1.21.1-1.1.1...26.3-1.2.0](https://github.com/SpacJoy/ProjectExpansionNeo/compare/1.21.1-1.1.1...26.3-1.2.0)
+Full Changelog (相对于 1.21.1-1.1.1): [https://github.com/SpacJoy/ProjectExpansionNeo-plus/compare/1.21.1-1.1.1...26.3-1.2.0](https://github.com/SpacJoy/ProjectExpansionNeo-plus/compare/1.21.1-1.1.1...26.3-1.2.0)
 
 ## ✨ 移植到 Minecraft 26.3
 

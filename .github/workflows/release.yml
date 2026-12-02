@@ -264,7 +264,7 @@ jobs:
             echo "### 安装"
             echo
             echo "1. 安装 Java 25、[Fabric Loader](https://fabricmc.net/use/) 与 [Fabric API](https://modrinth.com/mod/fabric-api)"
-            echo "2. 先安装前置 [ProjectEF Neo](https://github.com/SpacJoy/ProjectEF/releases)"
+            echo "2. 先安装前置 [ProjectEF Neo +](https://github.com/SpacJoy/ProjectEF/releases)"
             echo "3. 将 \`${MAIN_JAR}\` 放入 \`.minecraft/mods\` 目录"
             echo
             echo "> Forge Config API Port、fabric-permissions-api 等依赖已通过 jar-in-jar 内置,无需额外安装。"
