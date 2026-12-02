@@ -3,9 +3,14 @@
   "id": "projectexpansion",
   "version": "${version}",
   "name": "ProjectExpansionNeo+",
-  "description": "ProjectExpansionNeo+ expands ProjectEF Neo + with additional EMC machines, storage and utilities on Fabric.",
-  "authors": ["Chiway Wang"],
+  "description": "An expansion for ProjectEF Neo + on Minecraft 26.3.\n\nAdds 16 tiers of energy collectors, relays and power flowers, a compact sun, giant EMC storage, alchemical books that cut transmutation costs, a transmutation interface for automation, and a portable arcane transmutation tablet.",
+  "authors": ["Chiway Wang", "Space Joy"],
   "contributors": ["Donovan_DMC"],
+  "contact": {
+    "homepage": "https://github.com/SpacJoy/ProjectExpansionNeo-plus",
+    "issues": "https://github.com/SpacJoy/ProjectExpansionNeo-plus/issues",
+    "sources": "https://github.com/SpacJoy/ProjectExpansionNeo-plus"
+  },
   "license": "MIT",
   "icon": "icon.png",
   "environment": "*",
