@@ -1,4 +1,4 @@
-# 等价交换Neo扩展开发指南
+# 等价交换Neo+扩展开发指南
 
 本文件介绍构建、开发与验证流程。模组功能和安装说明见 [中文 README](README.md) / [English README](README.en.md)。
 
@@ -16,7 +16,7 @@
 | Fabric Loader | 0.16.14 |
 | Fabric API | 0.116.14+1.21.1 |
 | Fabric Loom | 1.10.5 |
-| ProjectEF Neo | 1.3.1（GitHub Release） |
+| ProjectEF Neo + | 1.3.1（GitHub Release） |
 
 普通构建使用已跟踪的生成资源，不需要 Node.js；重新生成资源时才需要 Bash、Node.js 和 npm。
 
@@ -49,7 +49,7 @@ Release 版本由 `gradle.properties` 中的 `projectef_version` 固定，避免
 两个 Wrapper 启动脚本都将 `GRADLE_USER_HOME` 固定为项目内的 **`.gradle_home/`**。
 IDE 或直接调用 Wrapper 主类时，也应指定相同的 Gradle 用户目录。
 
-ProjectEF Neo 的发布 JAR 内嵌提供 Forge Config API Port 和权限库。
+ProjectEF Neo + 的发布 JAR 内嵌提供 Forge Config API Port 和权限库。
 Loom 的开发环境重映射无法完整暴露前置 JAR 的内嵌库，因此本项目在构建脚本中单独声明相应开发依赖。
 
 ## 运行与验证
@@ -115,7 +115,7 @@ Java 修改至少执行编译；涉及事务、燃料、注册或网络的修改
 3. 更新日志素材按以下顺序取：手写 `release-notes/<tag>.md` 优先；否则从 `CHANGELOG.md` 抽出当前版本那一节
    （去掉 `Full Changelog` 行，Release 页面自带对比链接）；都没有时退回上一个 tag 以来的提交列表。
 4. 有密钥且用的不是手写稿时交给 DeepSeek 整理成面向玩家的中文列表；请求失败或响应异常时回退到原始素材，不阻断发布。
-5. 组装正文：AI 摘要 + 安装说明（Java 25 / Fabric Loader / Fabric API / ProjectEF Neo 前置）+ 产物说明表。
+5. 组装正文：AI 摘要 + 安装说明（Java 25 / Fabric Loader / Fabric API / ProjectEF Neo + 前置）+ 产物说明表。
    产物表由 `build/libs` 实际文件驱动，主 jar 置顶，源码 jar 标注「玩家不要下载」。
 6. 用 `softprops/action-gh-release` 创建 Release 并上传 `ProjectExpansionNeo-*.jar`。
 
@@ -165,8 +165,8 @@ Java 包根目录为 `src/main/java/cool/furry/mc/neoforge/projectexpansion/`。
 
 ## 维护约定
 
-- 中文名使用“等价交换Neo扩展”，英文名和发布 JAR 名称使用 `ProjectExpansionNeo`；模组 ID 保持 `projectexpansion`，
-  前置 ProjectEF Neo 的模组 ID 为 `projecte`。
+- 中文名使用“等价交换Neo+扩展”，英文显示名使用 `ProjectExpansionNeo+`，发布 JAR 名称仍是 `ProjectExpansionNeo-<mc>-<mod>.jar`（`build.gradle` 的 `archivesName` 不含加号）；模组 ID 保持 `projectexpansion`，
+  前置 ProjectEF Neo + 的模组 ID 为 `projecte`。
 - 修改注册 ID、数据组件、持久化数据或网络格式时，同时检查写入和读取位置。
 - Fabric Transfer API 的模拟与嵌套事务必须能回滚；EMC 保留 `BigInteger` 精度，
   流体使用 Fabric droplets（每桶 81,000）。
