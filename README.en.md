@@ -6,12 +6,12 @@
 <a href="https://github.com/SpacJoy/ProjectExpansionNeo-plus/blob/26.3/LICENSE"><img src="https://img.shields.io/github/license/SpacJoy/ProjectExpansionNeo-plus?label=License" alt="License"></a>
 <a href="https://github.com/deepseek-ai/deepseek-harness"><img src="https://img.shields.io/badge/powered_by-dsh-4D6BFE?style=flat-square&logo=deepseek&logoColor=white" alt="powered by dsh"></a>
 
-**ProjectExpansionNeo+** is an expansion for [ProjectEF Neo +](https://github.com/SpacJoy/ProjectEF) on **Minecraft 26.3 / Fabric**.
+**ProjectExpansionNeo+** is an expansion for [ProjectEF Neo +](https://github.com/SpacJoy/ProjectEF-plus) on **Minecraft 26.3 / Fabric**.
 Ported from the NeoForge version of Project Expansion, it adds more options for EMC generation, storage, and automation.
 
-> **Required dependency: [ProjectEF Neo +](https://github.com/SpacJoy/ProjectEF)**
+> **Required dependency: [ProjectEF Neo +](https://github.com/SpacJoy/ProjectEF-plus)**
 > This mod is an addon for ProjectEF Neo + and will not load without it.
-> For this branch use [ProjectEF 1.4.8](https://github.com/SpacJoy/ProjectEF/releases/tag/1.4.8)
+> For this branch use [ProjectEF 1.4.8](https://github.com/SpacJoy/ProjectEF-plus/releases/tag/1.4.8)
 > and download `ProjectEF-26.3-PE1.4.8.jar` — not the `-api.jar` or `-sources.jar` asset.
 
 > **This branch targets Minecraft 26.3.**
@@ -66,8 +66,8 @@ For this branch, use Minecraft 26.3, Java 25, and Fabric Loader 0.19.5 or later.
 Place the following in your instance's `mods/` directory:
 
 - Fabric API 0.165.0+26.3.
-- **[ProjectEF Neo +](https://github.com/SpacJoy/ProjectEF) 1.4.8 or newer** — the full Minecraft 26.3 JAR, from the
-  [ProjectEF 1.4.8 release page](https://github.com/SpacJoy/ProjectEF/releases/tag/1.4.8).
+- **[ProjectEF Neo +](https://github.com/SpacJoy/ProjectEF-plus) 1.4.8 or newer** — the full Minecraft 26.3 JAR, from the
+  [ProjectEF 1.4.8 release page](https://github.com/SpacJoy/ProjectEF-plus/releases/tag/1.4.8).
   This is a hard dependency; ProjectExpansionNeo+ does not load without it.
 - `ProjectExpansionNeo-26.3-1.2.3.jar`.
 
@@ -205,7 +205,7 @@ See the [development guide (Chinese)](DEV.md) for building, development setup, r
 
 - [Upstream Project Expansion](https://github.com/DonovanDMC/ProjectExpansion) — the original NeoForge mod
 - [wchiway/ProjectEF](https://github.com/wchiway/ProjectEF) — upstream ProjectEF (1.21.1 line)
-- [SpacJoy/ProjectEF](https://github.com/SpacJoy/ProjectEF) — the 26.3 ProjectEF this branch depends on
+- [SpacJoy/ProjectEF-plus](https://github.com/SpacJoy/ProjectEF-plus) — the 26.3 ProjectEF this branch depends on
 - [This branch (Minecraft 26.3)](https://github.com/SpacJoy/ProjectExpansionNeo-plus)
 
 This project retains upstream code, assets, and author attribution and is licensed under the [MIT License](LICENSE).

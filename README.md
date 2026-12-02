@@ -6,12 +6,12 @@
 <a href="https://github.com/SpacJoy/ProjectExpansionNeo-plus/blob/26.3/LICENSE"><img src="https://img.shields.io/github/license/SpacJoy/ProjectExpansionNeo-plus?label=License" alt="License"></a>
 <a href="https://github.com/deepseek-ai/deepseek-harness"><img src="https://img.shields.io/badge/powered_by-dsh-4D6BFE?style=flat-square&logo=deepseek&logoColor=white" alt="powered by dsh"></a>
 
-**等价交换Neo+扩展**（英文名 **ProjectExpansionNeo+**）是面向 **Minecraft 26.3 / Fabric** 的 [ProjectEF Neo +](https://github.com/SpacJoy/ProjectEF) 扩展，
+**等价交换Neo+扩展**（英文名 **ProjectExpansionNeo+**）是面向 **Minecraft 26.3 / Fabric** 的 [ProjectEF Neo +](https://github.com/SpacJoy/ProjectEF-plus) 扩展，
 由 Project Expansion 的 NeoForge 版本迁移而来，为 EMC 的生产、存储与自动化提供更多选择。
 
-> **前置模组：[ProjectEF Neo +](https://github.com/SpacJoy/ProjectEF)**
+> **前置模组：[ProjectEF Neo +](https://github.com/SpacJoy/ProjectEF-plus)**
 > 本模组是 ProjectEF Neo + 的扩展，缺少 ProjectEF Neo + 无法启动。
-> 本分支需要 [ProjectEF Neo +](https://github.com/SpacJoy/ProjectEF/releases) 中适用于 26.3 的完整 JAR，
+> 本分支需要 [ProjectEF Neo +](https://github.com/SpacJoy/ProjectEF-plus/releases) 中适用于 26.3 的完整 JAR，
 > 不是 `-api.jar` 或 `-sources.jar`。
 
 > **当前分支面向 Minecraft 26.3。**
@@ -65,8 +65,8 @@
 并在实例的 `mods/` 目录中放入：
 
 - Fabric API 0.165.0+26.3。
-- **[ProjectEF Neo +](https://github.com/SpacJoy/ProjectEF) 1.4.8 或更高**，即
-  [ProjectEF 1.4.8 Release 页](https://github.com/SpacJoy/ProjectEF/releases/tag/1.4.8) 中适用于 Minecraft 26.3 的完整 JAR。
+- **[ProjectEF Neo +](https://github.com/SpacJoy/ProjectEF-plus) 1.4.8 或更高**，即
+  [ProjectEF 1.4.8 Release 页](https://github.com/SpacJoy/ProjectEF-plus/releases/tag/1.4.8) 中适用于 Minecraft 26.3 的完整 JAR。
   这是硬性前置，缺少它 ProjectExpansionNeo+ 不会加载。
 - `ProjectExpansionNeo-26.3-1.2.3.jar`。
 
@@ -201,7 +201,7 @@ ProjectEF Neo + 内嵌提供 Forge Config API Port 和权限库，无需单独�
 
 - [上游 Project Expansion](https://github.com/DonovanDMC/ProjectExpansion) —— 原始 NeoForge 模组
 - [wchiway/ProjectEF](https://github.com/wchiway/ProjectEF) —— 上游 ProjectEF（1.21.1 分支）
-- [SpacJoy/ProjectEF](https://github.com/SpacJoy/ProjectEF) —— 本分支依赖的 26.3 版 ProjectEF
+- [SpacJoy/ProjectEF-plus](https://github.com/SpacJoy/ProjectEF-plus) —— 本分支依赖的 26.3 版 ProjectEF
 - [本分支仓库（Minecraft 26.3）](https://github.com/SpacJoy/ProjectExpansionNeo-plus)
 
 本项目保留上游代码、资源与作者署名，采用 [MIT 许可证](LICENSE)。

@@ -23,7 +23,7 @@ Full Changelog (相对于 26.3-1.2.2): [https://github.com/SpacJoy/ProjectExpans
 ## 🛠️ 其它
 
 - 新增两个配置项：`villagerTradeEmcFill`（交易是否允许用 EMC 付材料）与 `villagerTradeEmcFillFastTrading`（是否允许 Fast Trading 使用它），默认都开。
-- 发版流水线修了三处让它能在 26.3 线上跑起来的问题：CI 的 JDK 从 21 换成 25；Gradle daemon 的 JDK 要求改用 `gradle/gradle-daemon-jvm.properties`（不再写死本机路径）；ProjectEF 的依赖与安装链接指向真正发布了 26.3 产物的 `SpacJoy/ProjectEF`。
+- 发版流水线修了三处让它能在 26.3 线上跑起来的问题：CI 的 JDK 从 21 换成 25；Gradle daemon 的 JDK 要求改用 `gradle/gradle-daemon-jvm.properties`（不再写死本机路径）；ProjectEF 的依赖与安装链接指向真正发布了 26.3 产物的 `SpacJoy/ProjectEF-plus`。
 - 版本号升到 1.2.3
 
 ***

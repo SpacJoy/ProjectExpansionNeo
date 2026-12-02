@@ -29,7 +29,7 @@ repositories {
         forRepository {
             ivy {
                 name = 'ProjectEFReleases'
-                url = 'https://github.com/SpacJoy/ProjectEF/releases/download'
+                url = 'https://github.com/SpacJoy/ProjectEF-plus/releases/download'
                 patternLayout {
                     artifact "[revision]/[artifact]-${minecraft_version}-PE[revision](-[classifier]).[ext]"
                 }
