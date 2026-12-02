@@ -4,6 +4,22 @@
 
 ***
 
+# V26.3-1.2.4 (2026-12-02)
+
+**名字改了，文档也重写了一遍，游戏内和模组站上看到的东西终于对得上**
+Full Changelog (相对于 26.3-1.2.3): [https://github.com/SpacJoy/ProjectExpansionNeo-plus/compare/26.3-1.2.3...26.3-1.2.4](https://github.com/SpacJoy/ProjectExpansionNeo-plus/compare/26.3-1.2.3...26.3-1.2.4)
+
+## 🛠️ 其它
+
+- 模组英文名改为 `ProjectExpansionNeo+`，与中文名「等价交换Neo+扩展」对齐。发布用的 JAR 文件名仍是 `ProjectExpansionNeo-<mc>-<mod>.jar`，不带加号。
+- `fabric.mod.json` 补上作者 Space Joy 与仓库链接，描述从一句话扩成完整介绍，游戏内模组列表里能直接看到这个模组是干什么的。
+- 删掉了 `/px wiki` 命令。它指向的 wiki 页面从来没建过内容，现在物品 tooltip 直接提示看 README；GitHub 上两个仓库的 wiki 标签页也一并关掉了。
+- 仓库改名为 `SpacJoy/ProjectExpansionNeo-plus`，`build.gradle` 的前置依赖地址、README 与 CHANGELOG 里的链接、发版流水线的安装说明全部跟到新地址。前置仓库 `SpacJoy/ProjectEF-plus` 同样同步。
+- README 中英双份重写：补齐版本一览、四组功能说明、14 条 `/px` 命令与权限、炼金书六个子命令、两个配置文件的可调项、可选联动表。物品名逐条对齐游戏内中文译名，修正了「终极之星」统称三线星之阶梯、「奥术转换桌」与「奥术转化台」混用、「能量凝聚器 MK3」空格等错误。
+- 版本号升到 1.2.4
+
+***
+
 # V26.3-1.2.3 (2026-12-01)
 
 **村民交易可以直接用 EMC 付材料，不用再把东西先凑进背包**

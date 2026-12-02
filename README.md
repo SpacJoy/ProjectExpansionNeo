@@ -24,7 +24,7 @@
 
 | 分支 | Minecraft | 版本 | Fabric Loader | Fabric API | Java | 状态 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `26.3` | 26.3 | 1.2.3 | 0.19.5+ | 0.165.0+26.3 | 25 | 活跃开发 |
+| `26.3` | 26.3 | 1.2.4 | 0.19.5+ | 0.165.0+26.3 | 25 | 活跃开发 |
 | `mc1.21.1` | 1.21.1 | 1.2.x | 0.16.9+ | 0.116.14+1.21.1 | 21 | 维护 |
 
 模组 ID 始终是 `projectexpansion`，跨版本不随分支改变。
@@ -65,12 +65,12 @@
 并在实例的 `mods/` 目录中放入：
 
 - Fabric API 0.165.0+26.3。
-- **[ProjectEF Neo +](https://github.com/SpacJoy/ProjectEF-plus) 1.4.8 或更高**，即
-  [ProjectEF 1.4.8 Release 页](https://github.com/SpacJoy/ProjectEF-plus/releases/tag/1.4.8) 中适用于 Minecraft 26.3 的完整 JAR。
+- **[ProjectEF Neo +](https://github.com/SpacJoy/ProjectEF-plus) 1.4.9 或更高**，即
+  [ProjectEF 1.4.9 Release 页](https://github.com/SpacJoy/ProjectEF-plus/releases/tag/1.4.9) 中适用于 Minecraft 26.3 的完整 JAR。
   这是硬性前置，缺少它 ProjectExpansionNeo+ 不会加载。
-- `ProjectExpansionNeo-26.3-1.2.3.jar`。
+- `ProjectExpansionNeo-26.3-1.2.4.jar`。
 
-选择普通的 ProjectEF Neo + JAR，例如 `ProjectEF-26.3-PE1.4.8.jar`，**不要**下载 `-api.jar` 或 `-sources.jar` 作为游戏模组安装。
+选择普通的 ProjectEF Neo + JAR，例如 `ProjectEF-26.3-PE1.4.9.jar`，**不要**下载 `-api.jar` 或 `-sources.jar` 作为游戏模组安装。
 ProjectEF Neo + 内嵌提供 Forge Config API Port 和权限库，无需单独安装。
 同理，本模组的 `-sources.jar` 也不要放进 `mods/`。
 
@@ -81,9 +81,10 @@ ProjectEF Neo + 内嵌提供 Forge Config API Port 和权限库，无需单独�
 
 | 本模组 | 需要的 ProjectEF Neo + | Minecraft |
 | --- | --- | --- |
+| 1.2.4 | 1.4.9+ | 26.3 |
 | 1.2.3 | 1.3.4+ | 26.3 |
 
-`fabric.mod.json` 里声明的下限是 `projecte >= 1.3.4`；上面写的 1.4.8 是本分支当前测试过的版本，用更新的 ProjectEF Neo + 一般也没问题。
+`fabric.mod.json` 里声明的下限是 `projecte >= 1.3.4`；上面写的 1.4.9 是本分支当前测试过的版本，用更新的 ProjectEF Neo + 一般也没问题。
 
 ## 命令
 

@@ -25,7 +25,7 @@ Jump to: [Versions](#versions) · [Features](#features) · [Installation](#insta
 
 | Branch | Minecraft | Version | Fabric Loader | Fabric API | Java | Status |
 | --- | --- | --- | --- | --- | --- | --- |
-| `26.3` | 26.3 | 1.2.3 | 0.19.5+ | 0.165.0+26.3 | 25 | Active |
+| `26.3` | 26.3 | 1.2.4 | 0.19.5+ | 0.165.0+26.3 | 25 | Active |
 | `mc1.21.1` | 1.21.1 | 1.2.x | 0.16.9+ | 0.116.14+1.21.1 | 21 | Maintained |
 
 The mod ID is always `projectexpansion`; it does not change between branches.
@@ -66,12 +66,12 @@ For this branch, use Minecraft 26.3, Java 25, and Fabric Loader 0.19.5 or later.
 Place the following in your instance's `mods/` directory:
 
 - Fabric API 0.165.0+26.3.
-- **[ProjectEF Neo +](https://github.com/SpacJoy/ProjectEF-plus) 1.4.8 or newer** — the full Minecraft 26.3 JAR, from the
-  [ProjectEF 1.4.8 release page](https://github.com/SpacJoy/ProjectEF-plus/releases/tag/1.4.8).
+- **[ProjectEF Neo +](https://github.com/SpacJoy/ProjectEF-plus) 1.4.9 or newer** — the full Minecraft 26.3 JAR, from the
+  [ProjectEF 1.4.9 release page](https://github.com/SpacJoy/ProjectEF-plus/releases/tag/1.4.9).
   This is a hard dependency; ProjectExpansionNeo+ does not load without it.
-- `ProjectExpansionNeo-26.3-1.2.3.jar`.
+- `ProjectExpansionNeo-26.3-1.2.4.jar`.
 
-Choose the regular ProjectEF JAR, such as `ProjectEF-26.3-PE1.4.8.jar`, **not** the `-api.jar` or `-sources.jar` asset.
+Choose the regular ProjectEF JAR, such as `ProjectEF-26.3-PE1.4.9.jar`, **not** the `-api.jar` or `-sources.jar` asset.
 ProjectEF Neo + bundles Forge Config API Port and the permissions library; you do not need to install them separately.
 The `-sources.jar` of this mod must not go into `mods/` either.
 
@@ -79,9 +79,10 @@ The `-sources.jar` of this mod must not go into `mods/` either.
 
 | ProjectExpansionNeo+ | ProjectEF Neo + | Minecraft |
 | --- | --- | --- |
+| 1.2.4 | 1.4.9+ | 26.3 |
 | 1.2.3 | 1.3.4+ | 26.3 |
 
-The floor declared in `fabric.mod.json` is `projecte >= 1.3.4`; the 1.4.8 above is the version this branch is currently tested against, and a newer ProjectEF Neo + normally works too.
+The floor declared in `fabric.mod.json` is `projecte >= 1.3.4`; the 1.4.9 above is the version this branch is currently tested against, and a newer ProjectEF Neo + normally works too.
 
 The 1.21.1 branch instead needs Minecraft 1.21.1, Java 21, and Fabric Loader 0.16.9 or later, plus the
 [ProjectEF 1.21.1 JAR](https://github.com/wchiway/ProjectEF/releases).
