@@ -47,7 +47,7 @@ The expansion builds on ProjectEF's EMC system with four groups of content.
 
 ### EMC storage and automation
 
-- **Stars** in Magnum, Colossal, and Gargantuan lines, six tiers each — the backbone of EMC storage.
+- **Star ladder**: Magnum Stars, Colossal Stars and Gargantuan Stars, six tiers each, plus the standalone **Final Star** — the backbone of EMC storage.
 - **Transmutation Interface** exposes your transmutation space to compatible mods such as Applied Energistics.
 - **Energy Condenser MK3** is five condensers in one: every face except the bottom has its own input, processing, and lock slots, and the bottom is the shared output.
 
@@ -55,7 +55,7 @@ The expansion builds on ProjectEF's EMC system with four groups of content.
 
 - **Alchemical Books** (Basic / Advanced / Master / Arcane) record and teleport to coordinates for EMC; Advanced cuts the cost 50%, Master 80%, Arcane is free, and all support cross-dimension travel.
 - **Knowledge Sharing Book** passes your transmutation knowledge to another player.
-- **Advanced Alchemical Chests** come in all 16 dye colours; sneak-right-click with a matching alchemical bag to recolour one.
+- **Advanced Alchemical Chests** come in all 16 dye colours and share their contents with the alchemical bag of the same colour; right-click one with any alchemical bag to recolour it.
 - **Arcane Transmutation Tablet** is the top-tier portable table with a built-in crafting grid; press `K` by default to open it.
 - **Matter Upgrader** upgrades collectors, power flowers, and relays in place, charging the EMC price difference and requiring the next tier to be learned.
 - **Infinite Fuel** and **Infinite Steak** draw from your EMC account and never run out.
@@ -166,7 +166,7 @@ Recipe JSON now writes item references as plain strings instead of `{"item": "..
 ### 2. Behaviour fixes unique to this branch
 
 - **Arcane Transmutation Tablet count labels** are drawn in a separate stratum after the item icons, so the icons no longer cover them.
-- **EMC unit names** follow ProjectEF's EMC unit setting: Chinese prints 兆 / 京 / 垓, English prints Trillion / Quadrillion, and the top-left HUD, the arcane transmutation tablet and every tooltip agree. On auto the game language decides (Chinese uses 兆 / 京 / 垓 and so on instead of Quintillion-style English suffixes). The syncing needs ProjectEF 1.4 or newer; on an older prerequisite the names simply follow the language.
+- **EMC unit names** follow ProjectEF's EMC unit setting: Chinese prints 兆 / 京 / 垓, English prints Trillion / Quadrillion, and the top-left HUD, the Arcane Transmutation Tablet and every tooltip agree. On auto the game language decides (Chinese uses 兆 / 京 / 垓 and so on instead of Quintillion-style English suffixes). The syncing needs ProjectEF 1.4 or newer; on an older prerequisite the names simply follow the language.
 - **EMC per second readout** was showing twice the real gain; the two 20-tick samples are now averaged instead of summed.
 - **Stack limits** go through `getMaxStackSize()` instead of reading `MAX_STACK_SIZE` directly, so stacking mods such as Stackable are respected.
 - **Villager trades paid in EMC.** Selecting a trade while carrying a Transmutation Tablet or the Arcane Transmutation Tablet buys the missing payment items from EMC instead of requiring them in the inventory; `villagerTradeEmcFillRequiresKnowledge` decides whether those items must already be learned.
